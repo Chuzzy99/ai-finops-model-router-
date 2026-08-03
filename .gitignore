@@ -1,0 +1,12 @@
+# Environment variables (Keeps your API key safe!)
+.env
+
+# Python virtual environment
+venv/
+
+# Database file (users will create their own when they run the app)
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
