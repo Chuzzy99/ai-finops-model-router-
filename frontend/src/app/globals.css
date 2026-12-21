@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: #090d16;
+    color: #f1f5f9;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom sleek range slider for PM governance thresholds */
+input[type="range"].finops-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #1e293b;
+  outline: none;
+}
+
+input[type="range"].finops-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2px solid #10b981;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].finops-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].finops-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2px solid #10b981;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

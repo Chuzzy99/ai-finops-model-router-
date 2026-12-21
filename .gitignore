@@ -10,3 +10,10 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+
+# Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/next-env.d.ts
